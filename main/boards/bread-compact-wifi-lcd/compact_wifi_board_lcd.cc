@@ -298,3 +298,4 @@ public:
 };
 
 DECLARE_BOARD(CompactWifiBoardLCD);
+// trigger build
